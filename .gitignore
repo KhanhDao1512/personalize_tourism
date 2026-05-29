@@ -9,3 +9,6 @@ wheels/
 # Virtual environments
 .venv
 data/
+
+src/rag_agentic/retrieve/chroma_db/
+notebooks/vietnamese_vqa_dataset.json
